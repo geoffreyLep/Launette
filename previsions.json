@@ -1,7 +1,7 @@
 {
-  "date_maj": "2026-12-15T12:00:17.517258+00:00",
-  "niveau_actuel": 0.18,
-  "debit_actuel": 0.026,
+  "date_maj": "2026-12-15T12:30:09.206169+00:00",
+  "niveau_actuel": 0.17,
+  "debit_actuel": 0.025,
   "previsions": [
     {
       "horizon": "1 heure",
@@ -43,7 +43,7 @@
       "horizon": "48 heures",
       "heures": 48,
       "pluie_prevue": 3.3,
-      "niveau_prevu": 0.22,
+      "niveau_prevu": 0.21,
       "niveau_texte": "normal",
       "vigilance_classe": "normal",
       "vigilance_texte": "NORMAL"
@@ -52,7 +52,7 @@
       "horizon": "72 heures",
       "heures": 72,
       "pluie_prevue": 5.7,
-      "niveau_prevu": 0.22,
+      "niveau_prevu": 0.21,
       "niveau_texte": "normal",
       "vigilance_classe": "normal",
       "vigilance_texte": "NORMAL"
