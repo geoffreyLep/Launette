@@ -1,7 +1,7 @@
 {
-  "date_maj": "2026-12-15T12:30:09.206169+00:00",
+  "date_maj": "2026-12-16T12:00:21.052571+00:00",
   "niveau_actuel": 0.17,
-  "debit_actuel": 0.025,
+  "debit_actuel": 0.022,
   "previsions": [
     {
       "horizon": "1 heure",
@@ -33,8 +33,8 @@
     {
       "horizon": "24 heures",
       "heures": 24,
-      "pluie_prevue": 0.0,
-      "niveau_prevu": 0.19,
+      "pluie_prevue": 1.6,
+      "niveau_prevu": 0.21,
       "niveau_texte": "normal",
       "vigilance_classe": "normal",
       "vigilance_texte": "NORMAL"
@@ -42,7 +42,7 @@
     {
       "horizon": "48 heures",
       "heures": 48,
-      "pluie_prevue": 3.3,
+      "pluie_prevue": 2.5,
       "niveau_prevu": 0.21,
       "niveau_texte": "normal",
       "vigilance_classe": "normal",
@@ -51,7 +51,7 @@
     {
       "horizon": "72 heures",
       "heures": 72,
-      "pluie_prevue": 5.7,
+      "pluie_prevue": 2.9,
       "niveau_prevu": 0.21,
       "niveau_texte": "normal",
       "vigilance_classe": "normal",
